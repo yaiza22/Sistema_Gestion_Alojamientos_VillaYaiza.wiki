@@ -1,7 +1,12 @@
-# Proyecto Ingeniería de Software
-**Administradora de alojamientos Villa Yaiza **
 
-**Integrantes:** [Yaiza Angelina Sanchez Dueñez]  
-**Semestre:** 5to Ingeniería de Sistemas  
-**Fecha:** [8 marzo 2026]
+# Sistema de gestión de reservas de alojamientos Villa Yaiza
+## Universidad de Ibagué
+### Integrantes de equipo: 
+
+| Nombre | Código | Correo |
+| --- | --- | --- |
+| Yaiza Sanchez | 2220232034 | yaiza.sanchez@estudiantesunibague.edu.co |
+| Juan Murcia Cardozo | 2220232024 | juan.murcia@estudiantesunibague.edu.co |
+| Juan | 22| @estudiantesunibague.edu.co |
+| Johan | 22| @estudiantesunibague.edu.co |
 
