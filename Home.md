@@ -8,5 +8,5 @@
 | Yaiza Sanchez | 2220232034 | yaiza.sanchez@estudiantesunibague.edu.co |
 | Juan Murcia Cardozo | 2220232024 | juan.murcia@estudiantesunibague.edu.co |
 | Juan | 22| @estudiantesunibague.edu.co |
-| Johan | 22| @estudiantesunibague.edu.co |
+| Johan Ospina| 2220222010| johan.ospina@estudiantesunibague.edu.co |
 
