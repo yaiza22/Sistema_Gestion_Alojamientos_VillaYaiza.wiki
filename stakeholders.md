@@ -1,0 +1,5 @@
+| Identificador | Nombre Stakeholder | Impacto en el proyecto |
+| --- | --- | --- |
+| SH001 | Administrador(a) | Es el principal actor del negocio que se encarga de gestionar todas las actividades al manejo de reservas, inventarios, clientes y contratos. Se comunica directamente con los clientes y mantiene en correcto estado las bases del negocio. |
+| SH002 | Asistente | Es la auxiliar del administrador que se encarga de verificar que todos los procesos administrativos se desarrollen de forma correcta, verifica la información de los clientes, los pagos efectuados, los contratos, revisa los inventarios y apoya en todo momento al administrador. |
+| SH003 | Equipo de desarrollo | Es dueño de la aplicación, se encarga de gestionar el sistema de gestión de alojamientos Villa Yaiza (SGA - Villa Yaiza). Define los requisitos de la app como rendimiento, seguridad, normativas de pagos, disponibilidad continua y escalabilidad. Tienen la responsabilidad sobre fallas de la app y su mantenimiento. |
