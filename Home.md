@@ -1,10 +1,7 @@
-# Avance 1 - Proyecto Ingeniería de Software
-**Administradora de alojamientos XXY**
+# Proyecto Ingeniería de Software
+**Administradora de alojamientos Villa Yaiza **
 
-**Integrantes:** 
-    * Yaiza Angelina Sanchez Dueñez
-    * Juan Camilo Murcia Cardozo
-    * 
-    *
+**Integrantes:** [Yaiza Angelina Sanchez Dueñez]  
 **Semestre:** 5to Ingeniería de Sistemas  
-**Fecha:** 8 Marzo 2026
+**Fecha:** [8 marzo 2026]
+
