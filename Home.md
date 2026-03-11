@@ -7,6 +7,6 @@
 | --- | --- | --- |
 | Yaiza Sanchez | 2220232034 | yaiza.sanchez@estudiantesunibague.edu.co |
 | Juan Murcia Cardozo | 2220232024 | juan.murcia@estudiantesunibague.edu.co |
-| Juan Diego Londoño Laguna | 22| @estudiantesunibague.edu.co |
+| Juan Diego Londoño Laguna | 2220222024| juan.londono1@estudiantesunibague.edu.co |
 | Johan Ospina| 2220222010| johan.ospina@estudiantesunibague.edu.co |
 
