@@ -1,4 +1,5 @@
-## Stakeholders del Proyecto
+## Generalidades del Proyecto
+[Contexto del proyecto](contexto)
 [Stakeholders](stakeholders)
 
 -------------------
