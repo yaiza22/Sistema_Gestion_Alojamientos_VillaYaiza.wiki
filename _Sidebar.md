@@ -1,5 +1,6 @@
 ## Generalidades del Proyecto
 [Contexto del proyecto](contexto)
+
 [Stakeholders](stakeholders)
 
 -------------------
