@@ -1,8 +1,9 @@
 ## Generalidades del Proyecto
 [Contexto del proyecto](contexto)
 
-[Stakeholders](stakeholders)
-
+[Listado de Stakeholders](stakeholders)
+  - [Entrevistas](https://drive.google.com/file/d/1O8YM0SV2QbB3InU3MKRGnDYodBQYbFVN/view?usp=sharing)
+  - [Actas de reuniones](https://drive.google.com/drive/folders/1eJOwwCVw_HGouIqMnznvp-PcViT0QAUK?usp=sharing)
 -------------------
 
 ## Listado de historias de usuario
