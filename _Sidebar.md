@@ -16,8 +16,3 @@
 - [Diagrama Entidad-Relación](diagrama-er)
 - [Diagrama de secuencia](diagrama-secuencia)
 - [Diagrama de Casos de Uso](diagrama-casos-uso)
-
--------------------
-
-## Listado de historias de usuario
-[Listado HU](historias-de-usuario)
