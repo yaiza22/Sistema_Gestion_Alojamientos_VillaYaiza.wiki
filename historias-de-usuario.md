@@ -8,3 +8,4 @@
 | [HU006](HU006) | Registrar pagos e ingresos de una reserva | Como Administrador quiero registrar pagos e ingresos asociados a una reserva |
 | [HU007](HU007) | Generar reportes de ingresos mensuales| Como Administrador quiero generar reportes simples de ingresos mensuales y por propiedad|
 | [HU008](HU008) | Gestionar el inventario| Como Administrador quiero gestionar el inventario (CRUD de ítems con foto, cantidad, costo y estado “dañado”)|
+| [HU009](HU009) | Gestionar reservas | Como Administrador quiero realizar check-in y check-out de una reserva para registrar la hora real de entrada y salida, actualizar su estado y revisar inventario |
