@@ -27,4 +27,4 @@ Se utilizarán las siguientes tecnologías:
 
 **Hosting: Frontend en Vercel + Backend en Render y Bases de Datos en Neon: ** Se identificó que estos servicios eran los más viables, son herramientas gratuitas y soportan las tecnologías que se utilizarán. Vercel es perfecto para React + PWA (despliegue instantáneo y HTTPS), pero no soporta Django. Render maneja Django y Neon permite tener una BD postgres sin necesidad de suscribirse a planes adicionales o con temor de que se pierda la información por inactividad.
 
-**Diseño responsive: Tailwind CSS: **  permite crear interfaces modernas y totalmente responsive, se integra perfectamente con React y evita la sobrecarga de Bootstrap.
+**Diseño responsive: Tailwind CSS: ** permite crear interfaces modernas y totalmente responsive, se integra perfectamente con React y evita la sobrecarga de Bootstrap.
