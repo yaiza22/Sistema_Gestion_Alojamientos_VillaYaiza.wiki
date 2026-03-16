@@ -1,1 +1,0 @@
-[diagrama de clases](https://lucid.app/lucidchart/f6e320d9-33ff-4d3e-aaef-b752a42477b1/edit?viewport_loc=216%2C204%2C2547%2C1183%2C0_0&invitationId=inv_47231551-ba97-4887-9530-d8e3c62e49df)
