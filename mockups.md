@@ -1,0 +1,5 @@
+![login](https://github.com/user-attachments/assets/2b3c7f81-e805-4959-9f45-fe9adc3f9a4d)
+![dashboard](https://github.com/user-attachments/assets/f3890983-82ec-4fa7-a667-9e2ce7bee53f)
+![calendario](https://github.com/user-attachments/assets/0bb3f1ec-c0f3-4fd4-9ac5-695ce7b42842)
+![reservas](https://github.com/user-attachments/assets/0b4f0c18-522f-4cca-bbcc-ec183b64ae4d)
+![inventario](https://github.com/user-attachments/assets/0751bc07-a25c-4c7a-829f-ae0683b9ffde)
