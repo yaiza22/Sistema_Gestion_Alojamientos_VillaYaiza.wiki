@@ -1,5 +1,5 @@
 
-# Sistema de gestión de reservas de alojamientos Villa Yaiza
+# 
 ## Universidad de Ibagué - Proyecto ISW
 ### Integrantes de equipo: 
 
