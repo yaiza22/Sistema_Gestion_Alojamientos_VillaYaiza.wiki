@@ -53,7 +53,7 @@
 
 | ID | Riesgo | Probabilidad | Impacto | Nivel | Plan de mitigación | Responsable |
 |----|--------|:---:|:---:|:---:|---|---|
-| RG-01 | **Carga académica simultánea** del equipo genera retrasos en entregas | Alta (3) | Medio (2) | 🔴 6 | Definir un cronograma con hitos claros y revisiones semanales. Priorizar funcionalidades del MVP sobre características secundarias. | Equipo |
+| RG-01 | **Carga académica simultánea** del equipo genera retrasos en entregas | Alta (3) | Medio (2) | 🔴 6 | Definir un cronograma con hitos claros y revisiones semanales. Priorizar funcionalidades principales sobre características secundarias. | Equipo |
 | RG-02 | **Integración tardía** entre backend y frontend genera errores difíciles de depurar cerca de la entrega | Alta (3) | Alto (3) | 🔴 9 | Realizar integraciones parciales y tempranas desde que el primer endpoint REST esté disponible. No esperar a que todo el backend esté completo. | Equipo |
 | RG-03 | **Cambios en los modelos** durante el desarrollo generan migraciones conflictivas entre los miembros del equipo | Alta (3) | Medio (2) | 🔴 6 | Comunicar cualquier cambio en `models.py` al equipo antes de hacer commit. Acordar una rama de desarrollo (`dev`) separada de `main`. | Backend |
 | RG-04 | **Falta de validación con el stakeholder**  genera un producto que no se ajusta a las necesidades reales | Media (2) | Alto (3) | 🔴 6 | Programar sesiones de validación periódicas con Ana Lucía, especialmente al completar el módulo de reservas y el flujo de contratos. | Equipo |
