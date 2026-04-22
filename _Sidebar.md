@@ -2,7 +2,7 @@
 - [Contexto del proyecto](contexto)
 - [Listado de Stakeholders](stakeholders)
 - [Herramientas de desarrollo del proyecto](herramientas)
-- [Gestion de riesgos](Gestion de riesgos)
+- [Gestion de riesgos](Gestion-de-riesgos)
 
 -------------------
 
