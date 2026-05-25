@@ -1,3 +1,2 @@
-[Diagrama Entidad Relación](https://mermaid.ai/d/5eaf6a5d-a160-4224-930d-89f26abe0127)
-![Diagrama ER ISW Proyecto-2026-03-16-032937](https://github.com/user-attachments/assets/17423392-22bd-4098-96e2-5bc7ef524bac)
+[Diagrama Entidad Relación](https://lucid.app/lucidchart/ea3782d9-b03e-4de2-94d1-4a44818ea4cf/edit?viewport_loc=-813%2C-2349%2C1765%2C983%2C0_0&invitationId=inv_a6cbb9cf-9069-449f-bc4e-af40f3dac0e0)
 
